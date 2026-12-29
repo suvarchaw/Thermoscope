@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-28T23:31:55.157288+00:00",
-  "run_date": "2026-12-28",
-  "nrt_window_start": "2026-12-22",
-  "nrt_window_end": "2026-12-28",
+  "last_updated_utc": "2026-12-29T00:02:29.472243+00:00",
+  "run_date": "2026-12-29",
+  "nrt_window_start": "2026-12-23",
+  "nrt_window_end": "2026-12-29",
   "n_events": 3664,
   "n_closed": 3664,
   "n_provisional": 0,
